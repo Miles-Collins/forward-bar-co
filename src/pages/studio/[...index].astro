@@ -1,0 +1,16 @@
+---
+import { Studio } from 'sanity';
+import config from '../../../studio/sanity.config';
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Sanity Studio</title>
+	</head>
+	<body>
+		<Studio config={config} client:only="react" />
+	</body>
+</html>
